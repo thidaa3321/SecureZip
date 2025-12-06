@@ -14,10 +14,8 @@ Requirements:
 * Supported operating systems: Windows, macOS, Linux
 
 Install dependencies:
-
 ```
-go get golang.org/x/crypto
-go get golang.org/x/sys
+go get golang.org/x/crypto/argon2
 ```
 
 Build the program:
@@ -72,16 +70,19 @@ Force overwrite an existing output:
 
 ## Dependencies and Libraries Used
 
-Go Standard Library:
+### Go Standard Library:
+* **archive/zip** - ZIP compression and extraction
+* **crypto/aes** - AES-256 encryption
+* **crypto/cipher** - GCM authenticated encryption mode
+* **crypto/rand** - Cryptographically secure random generation
+* **flag** - Command-line argument parsing
+* **fmt, log** - Output and error logging
+* **io, os** - File I/O operations
+* **path/filepath** - Cross-platform path handling
+* **strings, errors** - String manipulation and error handling
 
-* archive/zip for ZIP compression and extraction
-* os, io, filepath for file operations
-* crypto/aes, crypto/cipher, crypto/rand for AES-GCM encryption
-
-External Modules:
-
-* golang.org/x/crypto for Argon2id key derivation
-* golang.org/x/sys for cross-platform system utilities
+### External Dependencies:
+* **golang.org/x/crypto/argon2** - Argon2id key derivation function for password-based encryption
 
 ## Summary
 
